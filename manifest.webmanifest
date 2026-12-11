@@ -1,0 +1,15 @@
+{
+  "name": "Sculpt — 20-Week Glute Program",
+  "short_name": "Sculpt",
+  "description": "A 20-week, 3-day-a-week strength program for glutes, legs, abs and toned arms.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#140f13",
+  "theme_color": "#140f13",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
